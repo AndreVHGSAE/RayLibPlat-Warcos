@@ -1,8 +1,7 @@
 ﻿  Game.cpp
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(21,35): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(22,41): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(23,39): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(24,37): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(25,34): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(26,34): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(22,35): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(23,41): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(24,39): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(25,37): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(26,35): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
   RayLibPlat.vcxproj -> C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\x64\Debug\RayLibPlat.exe

@@ -79,14 +79,6 @@ void Character::Collision(Tile& t)
                 position.y = t.GetPosition().y - 25;
                 velocity.y = 0;
                 isGrounded = true;
-                //if (velocity.x < 0)
-                //{
-                //    position.x += 5;
-                //}
-                //else if (velocity.x > 0)
-                //{
-                //    position.x -= 5;
-                //}
             }
         }
         break;
@@ -95,9 +87,6 @@ void Character::Collision(Tile& t)
         {
             if (CheckCollisionRecs(collider, t.getBoxCollider()))
             {
-                //position.y = t.GetPosition().y - 25;
-                //velocity.y = 0;
-                //isGrounded = true;
                 if (velocity.x < 0)
                 {
                     position.x += 5;
@@ -139,4 +128,9 @@ bool Character::CollectGold(Gold& g)
 bool Character::isAlive()
 {
     return false;
+}
+
+Rectangle Character::GetBoxCollider()
+{
+    return { position.x,position.y, size, size };
 }

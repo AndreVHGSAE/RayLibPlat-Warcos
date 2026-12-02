@@ -3,36 +3,52 @@
   "WorkspaceRootPath": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Gold.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Gold.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Enemy.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Enemy.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Character.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Character.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Tile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Tile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Brick.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Brick.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Character.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Character.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Game.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Game.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Brick.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Brick.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Wall.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Wall.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Wall.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Wall.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Gold.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Gold.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Gold.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Gold.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Tile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Tile.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Tile.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -41,10 +57,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Stairs.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Stairs.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Wall.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Wall.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Stairs.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
@@ -58,10 +70,6 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Alumno\\vcpkg\\buildtrees\\raylib\\src\\6.2-057da5832d.clean\\src\\rshapes.c||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Wall.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
-      "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Wall.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Brick.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
       "RelativeMoniker": "D:0:0:{DAF4BDC1-2F81-43B6-AEE8-88EE5B9D1399}|RayLibPlat\\RayLibPlat.vcxproj|solutionrelative:RayLibPlat\\Brick.h||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
     }
@@ -73,50 +81,50 @@
       "DocumentGroups": [
         {
           "DockedWidth": 183,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
+              "Title": "Enemy.h",
+              "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Enemy.h",
+              "RelativeDocumentMoniker": "RayLibPlat\\Enemy.h",
+              "ToolTip": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Enemy.h",
+              "RelativeToolTip": "RayLibPlat\\Enemy.h",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-12-02T17:32:35.722Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "Gold.h",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Gold.h",
               "RelativeDocumentMoniker": "RayLibPlat\\Gold.h",
               "ToolTip": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Gold.h",
               "RelativeToolTip": "RayLibPlat\\Gold.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-11-18T17:19:03.033Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 6,
               "Title": "Game.h",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Game.h",
               "RelativeDocumentMoniker": "RayLibPlat\\Game.h",
               "ToolTip": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Game.h",
               "RelativeToolTip": "RayLibPlat\\Game.h",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABAAAAAPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-10-29T17:06:17.896Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Tile.h",
-              "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Tile.h",
-              "RelativeDocumentMoniker": "RayLibPlat\\Tile.h",
-              "ToolTip": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Tile.h",
-              "RelativeToolTip": "RayLibPlat\\Tile.h",
-              "ViewState": "AgIAABEAAAAAAAAAAAAqwBwAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-09T15:32:06.288Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
+              "DocumentIndex": 9,
               "Title": "Wall.h",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Wall.h",
               "RelativeDocumentMoniker": "RayLibPlat\\Wall.h",
@@ -124,11 +132,12 @@
               "RelativeToolTip": "RayLibPlat\\Wall.h",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
-              "WhenOpened": "2026-11-12T15:49:54.887Z"
+              "WhenOpened": "2026-11-12T15:49:54.887Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "Stairs.h",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Stairs.h",
               "RelativeDocumentMoniker": "RayLibPlat\\Stairs.h",
@@ -140,20 +149,32 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 4,
               "Title": "Character.h",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Character.h",
               "RelativeDocumentMoniker": "RayLibPlat\\Character.h",
               "ToolTip": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Character.h",
               "RelativeToolTip": "RayLibPlat\\Character.h",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAQAAAAPAAAAAAAAAA==",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABsAAAAcAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
               "WhenOpened": "2026-11-09T16:11:46.969Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
+              "DocumentIndex": 12,
+              "Title": "Tile.h",
+              "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Tile.h",
+              "RelativeDocumentMoniker": "RayLibPlat\\Tile.h",
+              "ToolTip": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Tile.h",
+              "RelativeToolTip": "RayLibPlat\\Tile.h",
+              "ViewState": "AgIAABEAAAAAAAAAAAAqwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000680|",
+              "WhenOpened": "2026-11-09T15:32:06.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
               "Title": "Brick.h",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Brick.h",
               "RelativeDocumentMoniker": "RayLibPlat\\Brick.h",
@@ -167,50 +188,50 @@
         },
         {
           "DockedWidth": 187,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Gold.cpp",
-              "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Gold.cpp",
-              "RelativeDocumentMoniker": "RayLibPlat\\Gold.cpp",
-              "ToolTip": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Gold.cpp",
-              "RelativeToolTip": "RayLibPlat\\Gold.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAiAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Enemy.cpp",
+              "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Enemy.cpp",
+              "RelativeDocumentMoniker": "RayLibPlat\\Enemy.cpp",
+              "ToolTip": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Enemy.cpp",
+              "RelativeToolTip": "RayLibPlat\\Enemy.cpp",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACIAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-18T17:22:52.524Z",
+              "WhenOpened": "2026-12-02T17:32:42.897Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "Brick.cpp",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Brick.cpp",
               "RelativeDocumentMoniker": "RayLibPlat\\Brick.cpp",
               "ToolTip": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Brick.cpp",
               "RelativeToolTip": "RayLibPlat\\Brick.cpp",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-12T15:18:19.801Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
               "Title": "Game.cpp",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Game.cpp",
               "RelativeDocumentMoniker": "RayLibPlat\\Game.cpp",
               "ToolTip": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Game.cpp",
               "RelativeToolTip": "RayLibPlat\\Game.cpp",
-              "ViewState": "AgIAABsAAAAAAAAAAAAAACEAAAATAAAAAAAAAA==",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAAADkAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-10-29T17:07:56.01Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 8,
               "Title": "Wall.cpp",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Wall.cpp",
               "RelativeDocumentMoniker": "RayLibPlat\\Wall.cpp",
@@ -218,24 +239,38 @@
               "RelativeToolTip": "RayLibPlat\\Wall.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-12T15:50:03.987Z"
+              "WhenOpened": "2026-11-12T15:50:03.987Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 3,
               "Title": "Character.cpp",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Character.cpp",
               "RelativeDocumentMoniker": "RayLibPlat\\Character.cpp",
               "ToolTip": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Character.cpp",
               "RelativeToolTip": "RayLibPlat\\Character.cpp",
-              "ViewState": "AgIAAGgAAAAAAAAAAAAuwHQAAAAgAAAAAAAAAA==",
+              "ViewState": "AgIAADMAAAAAAAAAAAAAAIgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
               "WhenOpened": "2026-11-09T16:12:03.82Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
+              "Title": "Gold.cpp",
+              "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Gold.cpp",
+              "RelativeDocumentMoniker": "RayLibPlat\\Gold.cpp",
+              "ToolTip": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Gold.cpp",
+              "RelativeToolTip": "RayLibPlat\\Gold.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-11-18T17:22:52.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
               "Title": "Tile.cpp",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Tile.cpp",
               "RelativeDocumentMoniker": "RayLibPlat\\Tile.cpp",
@@ -243,12 +278,11 @@
               "RelativeToolTip": "RayLibPlat\\Tile.cpp",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
-              "WhenOpened": "2026-11-09T15:43:36.023Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-09T15:43:36.023Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 14,
               "Title": "Stairs.cpp",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\Stairs.cpp",
               "RelativeDocumentMoniker": "RayLibPlat\\Stairs.cpp",
@@ -260,7 +294,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
+              "DocumentIndex": 16,
               "Title": "rshapes.c",
               "DocumentMoniker": "C:\\Users\\Alumno\\vcpkg\\buildtrees\\raylib\\src\\6.2-057da5832d.clean\\src\\rshapes.c",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\Alumno\\vcpkg\\buildtrees\\raylib\\src\\6.2-057da5832d.clean\\src\\rshapes.c",
@@ -272,7 +306,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 15,
               "Title": "RayLibPlat.cpp",
               "DocumentMoniker": "C:\\Users\\vanha\\Desktop\\Visual Studio\\RayLibPlat-Warcos\\RayLibPlat\\RayLibPlat.cpp",
               "RelativeDocumentMoniker": "RayLibPlat\\RayLibPlat.cpp",

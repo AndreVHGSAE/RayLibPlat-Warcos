@@ -4,7 +4,7 @@
 #include "Gold.h"
 class Character
 {
-private:
+protected:
 	Vector2 position;
 	Vector3 velocity = { 0, 0 };
 	float gravity = 0.8f;
@@ -24,5 +24,7 @@ public:
 	bool CollectGold(Gold& g);
 
 	bool isAlive();
+
+	Rectangle GetBoxCollider();
 };
 

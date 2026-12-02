@@ -8,6 +8,7 @@ Game::Game()
 	InitWindow(screenWidth, screenHeight, "Plat");
     SetTargetFPS(30);
     Player = new Character({400, 100}, 25);
+    Enemy1 = new Enemy({600, 100}, 25);
 }
 
 Game::~Game()
@@ -22,8 +23,7 @@ void Game::InitGame()
         map.push_back(new Stairs(300, i * 25, 25));
         map.push_back(new Wall(775, i * 25, 25));
         map.push_back(new Wall(0, i * 25, 25));
-        map.push_back(new Wall(i * 25, 0, 25));
-        map.push_back(new Wall(i * 25, 575, 25));
+        map.push_back(new Brick(i * 25, 575, 25));
 
         coins.push_back(new Gold(300, 300, 25));
     }
@@ -38,6 +38,7 @@ void Game::Update()
     if (runGame == true)
     {
         Player->Update();
+        Enemy1->EnemyUpdate();
     }
 }
 
@@ -53,6 +54,7 @@ void Game::Draw()
         for (auto i : map)
         {
             Player->Collision(*i);
+            Enemy1->EnemyCollision(*i);
             i->Draw();
         }
         for (auto temp : coins)
@@ -66,6 +68,7 @@ void Game::Draw()
 
         }
         Player->Draw();
+        Enemy1->EnemyDraw();
     }
     else
     {
