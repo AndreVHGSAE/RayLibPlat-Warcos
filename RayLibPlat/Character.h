@@ -13,6 +13,7 @@ protected:
 	float size;
 	bool isGrounded = false;
 	bool isOnStairs = false;
+	bool flip = false;
 
 public:
 	Character(Vector2 pos, float s);

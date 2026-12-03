@@ -19,7 +19,15 @@ void Enemy::EnemyUpdate()
     position.x += velocity.x;
     position.y += velocity.y;
 
-
+    if (!isGrounded)
+    {
+        flip = !flip;
+    }
+    
+    if (flip)
+    velocity.x = -moveSpeed;
+    else
+    velocity.x = moveSpeed;
 }
 
 void Enemy::EnemyCollision(Tile& t)
@@ -46,10 +54,12 @@ void Enemy::EnemyCollision(Tile& t)
                 if (velocity.x < 0)
                 {
                     position.x += 5;
+                    flip = !flip;
                 }
                 else if (velocity.x > 0)
                 {
                     position.x -= 5;
+                    flip = !flip;
                 }
             }
         }
