@@ -3,6 +3,12 @@
 #include "Tile.h"
 #include "Player.h"
 
+[SerializeField]
+bool GameIsPaused = true;
+
+[Header]
+private UIManager  _Uimanager;
+
 Game::Game()
 {
 	InitWindow(screenWidth, screenHeight, "Plat");
@@ -51,7 +57,8 @@ void Game::Update()
     if (IsKeyDown(KEY_LEFT)) ballPos.x -= 2;
     if (IsKeyDown(KEY_UP)) ballPos.y -= 2;
     if (IsKeyDown(KEY_DOWN)) ballPos.y += 2;
-    if (IsKeyDown(KEY_DOWN)) Brick.
+    if (IsKeyDown(KEY_Z)) Brick;
+    if (IsKeyDown(KEY_P)) GameIsPaused = false;
 }
 
 void Game::Draw()
