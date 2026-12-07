@@ -67,11 +67,15 @@ void Enemy::EnemyCollision(Tile& t)
     }
 }
 
-void Enemy::EnemyCollidesPlayer(Character& c)
+bool Enemy::EnemyCollidesPlayer(Character& c)
 {
     Rectangle collider = { position.x,position.y,size,size };
     if (CheckCollisionRecs(collider, c.GetBoxCollider()))
     {
-        
+        return true;
+    }
+    else
+    {
+        return false;
     }
 }

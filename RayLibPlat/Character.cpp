@@ -52,6 +52,7 @@ void Character::Update()
     else
     {
         velocity.y += gravity;
+        isGrounded = false;
     }
     if (velocity.y >= 0 || ((IsKeyDown(KEY_W) && (IsKeyDown(KEY_D) || IsKeyDown(KEY_A)))))
     {
@@ -64,6 +65,8 @@ void Character::Update()
 void Character::Draw()
 {
     DrawRectangle(position.x, position.y, size, size, BLUE);
+
+    DrawRectangle(50, 50, size, size, BLUE);
 }
 
 void Character::Collision(Tile& t)

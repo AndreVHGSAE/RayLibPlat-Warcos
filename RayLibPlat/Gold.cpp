@@ -6,6 +6,7 @@ Gold::Gold(float x, float y, float size)
 	this->position.y = y;
 	this->size = size;
 	goldCollider = { x,y,size,size };
+	isActive = true;
 }
 
 Gold::~Gold()
@@ -14,7 +15,7 @@ Gold::~Gold()
 
 void Gold::Draw()
 {
-	if (isActive == true)
+	if (isActive)
 		DrawRectangle(position.x, position.y, size, size, YELLOW);
 }
 

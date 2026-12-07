@@ -24,8 +24,12 @@ private:
 
 	std::vector<Tile*> map;
 	std::vector<Gold*> coins;
+	std::vector<Enemy*> enemy;
 
 	bool runGame = false;
+
+	int points = 0;
+	int HP = 1000000;
 public:
 	Game();
 	~Game();

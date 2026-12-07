@@ -12,6 +12,6 @@ public:
     void EnemyDraw();
     void EnemyUpdate();
     void EnemyCollision(Tile& t);
-    void EnemyCollidesPlayer(Character& c);
+    bool EnemyCollidesPlayer(Character& c);
 };
 
