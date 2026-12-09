@@ -27,5 +27,7 @@ public:
 	bool isAlive();
 
 	Rectangle GetBoxCollider();
+
+	void ResetPos(Vector2 position);
 };
 

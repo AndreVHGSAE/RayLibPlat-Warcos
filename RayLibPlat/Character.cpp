@@ -92,11 +92,11 @@ void Character::Collision(Tile& t)
             {
                 if (velocity.x < 0)
                 {
-                    position.x += 5;
+                    position.x += 20;
                 }
                 else if (velocity.x > 0)
                 {
-                    position.x -= 5;
+                    position.x -= 10;
                 }
             }
         }
@@ -136,4 +136,10 @@ bool Character::isAlive()
 Rectangle Character::GetBoxCollider()
 {
     return { position.x,position.y, size, size };
+}
+
+void Character::ResetPos(Vector2 position)
+{
+    this->position = position;
+    this->velocity = { 0, 0 };
 }

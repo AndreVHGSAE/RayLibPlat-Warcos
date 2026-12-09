@@ -27,8 +27,6 @@ void Game::InitGame()
 		map.push_back(new Wall(0, i * 25, 25));
 		map.push_back(new Brick(i * 25, 575, 25));
 	}
-	coins.push_back(new Gold(300, 300, 25));
-	coins.push_back(new Gold(300, 400, 25));
 
 	for (int i = 0; i < 5; i++)
 	{
@@ -44,7 +42,10 @@ void Game::InitGame()
 void Game::Update()
 {
 	if (IsKeyPressed(KEY_SPACE) && runGame == false)
+	{
+		ResetGame();
 		runGame = true;
+	}
 	if (runGame == true)
 	{
 		m_Player->Update();
@@ -59,6 +60,8 @@ void Game::Update()
 				delete* temp;
 				temp = coins.erase(temp);
 				points += 1;
+				if (points >= 2)
+					winGame = true;
 			}
 			else
 			{
@@ -66,12 +69,13 @@ void Game::Update()
 			}
 		}
 	}
+
 }
 
 void Game::Draw()
 {
 	BeginDrawing();
-	if (runGame == true)
+	if (runGame == true && !loseGame && !winGame)
 	{
 		ClearBackground(BLACK);
 		//DrawCircleV(ballPos, 50, RED);
@@ -82,6 +86,8 @@ void Game::Draw()
 			ie->EnemyUpdate();
 			if (ie->EnemyCollidesPlayer(*m_Player))
 			HP--;
+			if (HP <= 0)
+				loseGame = true;
 			ie->EnemyDraw();
 		}
 		//Enemy1->EnemyUpdate();
@@ -110,6 +116,16 @@ void Game::Draw()
 		//DrawText("HP: ", 10, 40, 25, WHITE);
 		DrawText(TextFormat("HP: %d", HP), 10, 40, 25, WHITE);
 	}
+	else if (winGame)
+	{
+		runGame = false;
+		ClearBackground(YELLOW);
+	}
+	else if (loseGame)
+	{
+		runGame = false;
+		ClearBackground(RED);
+	}
 	else
 	{
 		ClearBackground(DARKBLUE);
@@ -117,6 +133,21 @@ void Game::Draw()
 		DrawText("Press Space to Start", 300, 400, 25, BLACK);
 	}
 	EndDrawing();
+}
+
+void Game::ResetGame()
+{
+	HP = 10;
+	points = 0;
+
+	winGame = false;
+	loseGame = false;
+
+	m_Player->ResetPos({ 400, 100 });
+	enemy[0]->ResetPos({ 200, 100 });
+
+	coins.push_back(new Gold(300, 300, 25));
+	coins.push_back(new Gold(300, 400, 25));
 }
 
 

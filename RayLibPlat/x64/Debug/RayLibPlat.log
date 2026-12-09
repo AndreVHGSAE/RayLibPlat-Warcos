@@ -1,10 +1,7 @@
-﻿  Game.cpp
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(23,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(24,35): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(25,35): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(26,33): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(27,31): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(28,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(35,36): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Game.cpp(36,36): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+﻿  Enemy.cpp
+C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Enemy.cpp(13,46): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Enemy.cpp(13,40): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Enemy.cpp(13,36): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\RayLibPlat\Enemy.cpp(13,24): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+  LINK : no se encontró C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\x64\Debug\RayLibPlat.exe o no lo generó el último vínculo incremental; ejecutando vínculo completo
   RayLibPlat.vcxproj -> C:\Users\vanha\Desktop\Visual Studio\RayLibPlat-Warcos\x64\Debug\RayLibPlat.exe

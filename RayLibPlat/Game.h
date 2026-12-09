@@ -28,9 +28,11 @@ private:
 	std::vector<Enemy*> enemy;
 
 	bool runGame = false;
+	bool winGame = false;
+	bool loseGame = false;
 
 	int points = 0;
-	int HP = 100;
+	int HP = 10;
 public:
 	Game();
 	~Game();
@@ -39,5 +41,7 @@ public:
 	void Update();
 	void Draw();
 	bool IsPlaying() { return WindowShouldClose(); }
+
+	void ResetGame();
 };
 
