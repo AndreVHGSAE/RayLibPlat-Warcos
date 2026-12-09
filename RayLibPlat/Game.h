@@ -2,6 +2,7 @@
 #include <raylib.h>
 #include "Tile.h"
 #include "Character.h"
+#include "Player.h"
 #include <vector>
 #include "Brick.h"
 #include "Wall.h"
@@ -13,7 +14,7 @@ class Game
 {
 private:
 	Tile* Tile1;
-	Character* Player;
+	Character* m_Player;
 	Enemy* Enemy1;
 
 	bool playing = false;
@@ -29,7 +30,7 @@ private:
 	bool runGame = false;
 
 	int points = 0;
-	int HP = 1000000;
+	int HP = 100;
 public:
 	Game();
 	~Game();

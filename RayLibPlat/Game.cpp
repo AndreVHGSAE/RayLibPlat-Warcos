@@ -2,12 +2,13 @@
 #include "Tile.h"
 #include "Gold.h"
 #include "Character.h"
+#include "Player.h"
 
 Game::Game()
 {
 	InitWindow(screenWidth, screenHeight, "Plat");
 	SetTargetFPS(30);
-	Player = new Character({ 400, 100 }, 25);
+	m_Player = new Player({ 400, 100 }, 25);
 	//Enemy1 = new Enemy({700, 100}, 25);
 }
 
@@ -25,10 +26,9 @@ void Game::InitGame()
 		map.push_back(new Wall(775, i * 25, 25));
 		map.push_back(new Wall(0, i * 25, 25));
 		map.push_back(new Brick(i * 25, 575, 25));
-
-		coins.push_back(new Gold(300, 300, 25));
-		coins.push_back(new Gold(300, 400, 25));
 	}
+	coins.push_back(new Gold(300, 300, 25));
+	coins.push_back(new Gold(300, 400, 25));
 
 	for (int i = 0; i < 5; i++)
 	{
@@ -47,13 +47,13 @@ void Game::Update()
 		runGame = true;
 	if (runGame == true)
 	{
-		Player->Update();
+		m_Player->Update();
 		//Enemy1->EnemyUpdate();
 
 		for (auto temp = coins.begin(); temp != coins.end();)
 		{
 			(*temp)->Draw();
-			if (Player->CollectGold(**temp))
+			if (m_Player->CollectGold(**temp))
 			{
 				(*temp)->SetIsActive(false);
 				delete* temp;
@@ -75,12 +75,19 @@ void Game::Draw()
 	{
 		ClearBackground(BLACK);
 		//DrawCircleV(ballPos, 50, RED);
-		Player->Update();
-		Player->Draw();
+		m_Player->Update();
+		m_Player->Draw();
+		for (auto ie : enemy)
+		{
+			ie->EnemyUpdate();
+			if (ie->EnemyCollidesPlayer(*m_Player))
+			HP--;
+			ie->EnemyDraw();
+		}
 		//Enemy1->EnemyUpdate();
 		for (auto i : map)
 		{
-			Player->Collision(*i);
+			m_Player->Collision(*i);
 			i->Draw();
 			for (auto ie : enemy)
 			{
@@ -93,7 +100,8 @@ void Game::Draw()
 			ie->EnemyUpdate();
 			ie->EnemyDraw();
 		}
-
+		m_Player->Update();
+		m_Player->Draw();
 
 		//Enemy1->EnemyDraw();
 
