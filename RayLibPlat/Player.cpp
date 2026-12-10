@@ -11,19 +11,27 @@ Player::~Player()
 {
 }
 
-void Player::PlayerCollisionCheck(Brick& b)
-{
-	Rectangle player{ position.x +10, position.y+ 10,size,size };
-	if (IsKeyDown(KEY_Z))CheckCollisionRecs(player, b.GetBoxCollider());
-	{
-		b.floor = false;
 
+void Player::Dig(std::vector<Tile*>& map)
+{
+	int dir = 0;
+	if (IsKeyPressed(KEY_Z)) dir = -1;
+	if (IsKeyPressed(KEY_X)) dir = 1;
+	if (dir == 0 || !isGrounded) return;
+
+	Vector2 probe = { position.x + size / 2 + dir * size, position.y + size + size / 2 };
+	for (Tile* t : map)
+	{
+		if (t->GetType() == TileType::Brick && CheckCollisionPointRec(probe, t->GetBoxCollider()))
+		{
+			static_cast<Brick*>(t)->Dig();
+		}
 	}
 }
 
 void Player::Update()
 {
-	velocity.y += gravity;
+	isGrounded = false;
 	if (IsKeyDown(KEY_A))
 	{
 		velocity.x = -moveSpeed;

@@ -19,9 +19,12 @@ protected:
 	void SetType(TileType t) { type = t; }
 public:
 	Tile(float x, float y, float size);
-	~Tile();
+	virtual ~Tile();
 
-	void Update(float DT);
+	virtual void Update(float DT);
+
+	virtual bool IsSolid() const { return true; }
+
 	virtual void Draw() const = 0;
 
 	TileType GetType() { return type;  }

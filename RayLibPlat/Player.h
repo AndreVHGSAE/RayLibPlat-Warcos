@@ -2,6 +2,7 @@
 #include "Character.h"
 #include "raylib.h"
 #include "Brick.h"
+#include <vector>
 class Player :
 
     public Character
@@ -13,8 +14,7 @@ public:
     Player(float x, float y, float size);
     ~Player();
 
-    void PlayerCollisionCheck(Brick& t);
-
+    void Dig(std::vector<Tile*>& map);
     void Update() override;
     void Draw() override;
 };
