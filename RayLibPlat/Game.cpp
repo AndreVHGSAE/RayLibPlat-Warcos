@@ -21,8 +21,11 @@ void Game::InitGame()
 	for (int i = 0; i < 50; i++)
 	{
 		map.push_back(new Brick(i * 25, 425, 25));
+		map.push_back(new Brick(i * 25, 400, 25));
+
 		map.push_back(new Stairs(625, i * 25, 25));
 		map.push_back(new Stairs(150, i * 25, 25));
+
 		map.push_back(new Wall(775, i * 25, 25));
 		map.push_back(new Wall(0, i * 25, 25));
 		map.push_back(new Brick(i * 25, 575, 25));
@@ -35,6 +38,11 @@ void Game::InitGame()
 	}
 
 	enemy.push_back(new Enemy({ 700, 275 }, 25));
+
+	Brick* b = new Brick(300, 375, 25);
+	b->SetIsActive(false);
+
+	map.push_back(b);
 
 	ballPos = { (float)screenWidth / 2,(float)screenWidth / 2 };
 }
@@ -129,25 +137,25 @@ void Game::Draw()
 	else
 	{
 		ClearBackground(DARKBLUE);
-		DrawText("LOAD RUNNER", 350, 300, 25, YELLOW);
-		DrawText("Press Space to Start", 300, 400, 25, BLACK);
+		DrawText("LOAD RUNNER", 325, 250, 25, YELLOW);
+		DrawText("Press Space to Start",275, 350, 25, BLACK);
 	}
 	EndDrawing();
 }
 
 void Game::ResetGame()
 {
-	HP = 10;
+	HP = 100;
 	points = 0;
 
 	winGame = false;
 	loseGame = false;
 
 	m_Player->ResetPos({ 400, 100 });
-	enemy[0]->ResetPos({ 200, 100 });
+	enemy[0]->ResetPos({ 350, 100 });
 
-	coins.push_back(new Gold(300, 300, 25));
-	coins.push_back(new Gold(300, 400, 25));
+	coins.push_back(new Gold(100, 275, 25));
+	coins.push_back(new Gold(300, 375, 25));
 }
 
 

@@ -36,13 +36,17 @@ void Enemy::EnemyCollision(Tile& t)
     switch (t.GetType())
     {
     case TileType::Brick:
-        if (t.GetIsActive())
+        if (CheckCollisionRecs(collider, t.getBoxCollider()))
         {
-            if (CheckCollisionRecs(collider, t.getBoxCollider()))
+            if (t.GetIsActive())
             {
                 position.y = t.GetPosition().y - 25;
                 velocity.y = 0;
                 isGrounded = true;
+            }
+            else
+            {
+                flip = !flip;
             }
         }
         break;

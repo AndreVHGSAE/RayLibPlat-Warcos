@@ -8,7 +8,7 @@ protected:
 	Vector2 position;
 	Vector3 velocity = { 0, 0 };
 	float gravity = 0.8f;
-	const float moveSpeed = 5.0f;
+	const float moveSpeed = 1.0f;
 	const float jumpForce = -2;
 	float size;
 	bool isGrounded = false;
