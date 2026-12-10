@@ -22,20 +22,60 @@ void Character::Draw()
 
 void Character::CollisionCheck(Tile& t)
 {
-	Rectangle player = { position.x,position.y, size, size };
-	switch (t.GetType())
-	{
-	case TileType::Brick:
-		if (CheckCollisionRecs(player, t.GetBoxCollider()))
-		{
-			position.y = t.GetPosition().y - 25;
-			velocity.y = 0;
-			isGrounded = true;
-		}
-		break;
-	case TileType::Wall:
-		break;
-	case TileType::Stairs:
-		break;
-	}
+    Rectangle collider = { position.x,position.y,size,size };
+    switch (t.GetType())
+    {
+    case TileType::Brick:
+        if (t.GetIsActive())
+        {
+            if (CheckCollisionRecs(collider, t.GetBoxCollider()))
+            {
+                position.y = t.GetPosition().y - 25;
+                velocity.y = 0;
+                isGrounded = true;
+            }
+        }
+        break;
+    case TileType::Wall:
+        if (t.GetIsActive())
+        {
+            if (CheckCollisionRecs(collider, t.GetBoxCollider()))
+            {
+                if (velocity.x < 0)
+                {
+                    position.x += 20;
+                }
+                else if (velocity.x > 0)
+                {
+                    position.x -= 10;
+                }
+            }
+        }
+        break;
+    case TileType::Stairs:
+        if (t.GetIsActive())
+        {
+            if (CheckCollisionRecs(collider, t.GetBoxCollider()))
+            {
+                isOnStairs = true;
+            }
+        }
+        break;
+
+    }
+}
+
+bool Character::CollectGold(Gold& g)
+{
+    return false;
+}
+
+bool Character::isAlive()
+{
+    return false;
+}
+void Character::ResetPos(Vector2 position)
+{
+    this->position = position;
+    this->velocity = { 0, 0 };
 }

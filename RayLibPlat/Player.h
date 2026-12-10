@@ -15,7 +15,7 @@ public:
     ~Player();
 
     void Dig(std::vector<Tile*>& map);
-    void Update() override;
-    void Draw() override;
+    void Update();
+    void Draw();
 };
 

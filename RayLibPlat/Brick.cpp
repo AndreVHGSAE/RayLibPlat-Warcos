@@ -40,3 +40,4 @@ void Brick::Dig()
 		timer = 0.0f;
 	}
 }
+

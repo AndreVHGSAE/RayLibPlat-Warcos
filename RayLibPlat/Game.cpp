@@ -123,20 +123,20 @@ void Game::Update()
         t->Update(dt);
         player->CollisionCheck(*t);
 
-        /*if (b != nullptr) //Añadir cosas de enemigos (Andre) aqui.
-        {
-            for (Enemy* e : enemies)
-            {
-                if (b->IsOpen() && CheckCollisionPointRec(e->GetCenter(), b->GetBoxCollider()))
-                {
-                    e->SetTrapped(true);
-                }
-                if (wasOpen && !b->IsOpen() && CheckCollisionPointRec(e->GetCenter(), b->GetBoxCollider()))
-                {
-                    e->Respawn();
-                }
-            }
-        }*/
+        //if (b != nullptr) //Añadir cosas de enemigos (Andre) aqui.
+        //{
+        //    for (Enemy* e : enemies)
+        //    {
+        //        if (b->IsOpen() && CheckCollisionPointRec(e->GetCenter(), b->GetBoxCollider()))
+        //        {
+        //            e->SetTrapped(true);
+        //        }
+        //        if (wasOpen && !b->IsOpen() && CheckCollisionPointRec(e->GetCenter(), b->GetBoxCollider()))
+        //        {
+        //            e->Respawn();
+        //        }
+        //    }
+        //}
     }
 
     player->Dig(map);

@@ -1,23 +1,49 @@
-﻿  Game.cpp
-C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\Character.h(11,18): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
-  (compilando archivo de origen "Game.cpp")
+﻿  Brick.cpp
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Brick.cpp(27,47): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Brick.cpp(27,41): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Brick.cpp(27,37): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Brick.cpp(27,25): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Brick.cpp(31,52): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Brick.cpp(31,46): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Brick.cpp(31,42): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Brick.cpp(31,30): warning C4244: 'argument': conversion from 'const float' to 'int', possible loss of data
+  Game.cpp
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Character.h(12,18): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'Game.cpp')
   
-C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\Game.cpp(23,35): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\Game.cpp(24,34): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\Game.cpp(29,35): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\Game.cpp(30,34): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
-C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\Game.cpp(35,46): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(23,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(24,40): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(25,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(30,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(31,34): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(36,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(40,41): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(47,44): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(53,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(54,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(55,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(60,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(64,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(68,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(74,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(79,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(83,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(84,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(89,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(94,35): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(102,39): warning C4244: 'argument': conversion from 'int' to 'float', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Game.cpp(148,27): warning C4091: '': ignored on left of 'Brick' when no variable is declared
   Player.cpp
-C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\Character.h(11,18): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
-  (compilando archivo de origen "Player.cpp")
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Character.h(12,18): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'Player.cpp')
   
-C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\Player.cpp(40,46): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\Player.cpp(40,40): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\Player.cpp(40,36): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\Player.cpp(40,24): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Player.cpp(58,46): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Player.cpp(58,40): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Player.cpp(58,36): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Player.cpp(58,24): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
   RayLibPlat.cpp
-C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\Character.h(11,18): warning C4305: 'inicializando': truncamiento de 'double' a 'float'
-  (compilando archivo de origen "RayLibPlat.cpp")
+C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\RayLibPlat\Character.h(12,18): warning C4305: 'initializing': truncation from 'double' to 'float'
+  (compiling source file 'RayLibPlat.cpp')
   
-  Generando código...
-  RayLibPlat.vcxproj -> C:\Users\alumnos\Documents\GitHub\RayLibPlat-Warcos\x64\Debug\RayLibPlat.exe
+  Generating Code...
+  RayLibPlat.vcxproj -> C:\Users\Alumno\Desktop\Santiago C\RayLibPlat-Warcos\x64\Debug\RayLibPlat.exe
