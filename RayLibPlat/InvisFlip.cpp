@@ -10,5 +10,5 @@ InvisFlip::~InvisFlip(){}
 
 void InvisFlip::Draw() const
 {
-	DrawRectangle(position.x, position.y, size, size, BLUE);
+	DrawRectangle(position.x, position.y, size, size, GREEN);
 }

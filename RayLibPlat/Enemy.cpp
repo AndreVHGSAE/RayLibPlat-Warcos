@@ -57,7 +57,7 @@ void Enemy::EnemyCollision(Tile& t)
             {
                 if (velocity.x < 0)
                 {
-                    position.x += 20;
+                    position.x += 10;
                     flip = !flip;
                 }
                 else if (velocity.x > 0)
@@ -73,7 +73,7 @@ void Enemy::EnemyCollision(Tile& t)
         {
             if (velocity.x < 0)
             {
-                position.x += 20;
+                position.x += 10;
                 flip = !flip;
             }
             else if (velocity.x > 0)

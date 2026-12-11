@@ -65,8 +65,6 @@ void Character::Update()
 void Character::Draw()
 {
     DrawRectangle(position.x, position.y, size, size, BLUE);
-
-    DrawRectangle(50, 50, size, size, BLUE);
 }
 
 void Character::Collision(Tile& t)

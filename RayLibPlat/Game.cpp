@@ -43,6 +43,7 @@ void Game::InitGame()
 	b->SetIsActive(false);*/
 
 	map.push_back(new InvisFlip(300, 375, 25));
+	map.push_back(new InvisFlip(500, 375, 25));
 
 	//map.push_back(b);
 
