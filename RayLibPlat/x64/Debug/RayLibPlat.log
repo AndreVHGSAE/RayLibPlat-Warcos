@@ -1,6 +1,26 @@
-﻿  Enemy.cpp
-C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Enemy.cpp(21,46): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Enemy.cpp(21,40): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Enemy.cpp(21,36): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
-C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Enemy.cpp(21,24): warning C4244: 'argumento': conversión de 'float' a 'int'; posible pérdida de datos
+﻿  Game.cpp
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(23,28): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(24,28): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(25,28): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(30,31): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(31,32): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(32,33): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(33,33): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(38,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(39,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(44,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(49,35): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(53,35): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(58,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(62,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(67,33): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(71,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(76,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(80,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(84,33): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(85,33): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(90,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(91,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(95,29): warning C4244: 'argumento': conversión de 'int' a 'float'; posible pérdida de datos
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\Game.cpp(287,24): warning C4267: '=': conversión de 'size_t' a 'int'; posible pérdida de datos
   RayLibPlat.vcxproj -> C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\x64\Debug\RayLibPlat.exe

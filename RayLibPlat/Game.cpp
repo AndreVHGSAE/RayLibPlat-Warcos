@@ -8,7 +8,7 @@ Game::Game()
 {
 	InitWindow(screenWidth, screenHeight, "Plat");
 	SetTargetFPS(30);
-	m_Player = new Player({ 400, 100 }, 25);
+	m_Player = new Player({ 350, 450 }, 25);
 	//Enemy1 = new Enemy({700, 100}, 25);
 }
 
@@ -18,39 +18,112 @@ Game::~Game()
 
 void Game::InitGame()
 {
-	for (int i = 0; i < 31; i++)
+	for (int i = 0; i < 32; i++)
 	{
-		map.push_back(new Brick(i * 25, 425, 25));
-		map.push_back(new Brick(i * 25, 400, 25));
-
-		map.push_back(new Stairs(625, i * 25, 25));
-		map.push_back(new Stairs(150, i * 25, 25));
-
-		map.push_back(new Wall(775, i * 25, 25));
-		map.push_back(new Wall(0, i * 25, 25));
+		map.push_back(new Wall(i * 25, 0, 25));
+		map.push_back(new Wall(i * 25, 25, 25));
 		map.push_back(new Wall(i * 25, 575, 25));
+	}
+
+	for (int i = 2; i < 23; i++)
+	{
+		map.push_back(new Wall(0, i * 25, 25));
+		map.push_back(new Wall(25, i * 25, 25));
+		map.push_back(new Wall(750, i * 25, 25));
+		map.push_back(new Wall(775, i * 25, 25));
+	}
+
+	for (int i = 2; i <= 29; i++)
+	{
+		map.push_back(new Brick(i * 25, 525, 25));
 		map.push_back(new Brick(i * 25, 550, 25));
 	}
 
-	for (int i = 0; i < 5; i++)
+	for (int i = 9; i <= 23; i++)
 	{
-		map.push_back(new Brick((i * 25) + 25, 300, 25));
-		map.push_back(new Brick((i * 25) + 650, 300, 25));
+		map.push_back(new Brick(i * 25, 500, 25));
 	}
 
-	enemy.push_back(new Enemy({ 700, 275 }, 25));
-	enemy.push_back(new Enemy({ 1000, 275 }, 25));
+	for (int i = 9; i <= 20; i++)
+	{
+		map.push_back(new Stairs(100, i * 25, 25));
+	}
+	for (int i = 10; i <= 20; i++)
+	{
+		map.push_back(new Stairs(625, i * 25, 25));
+	}
+
+	for (int i = 2; i <= 3; i++)
+	{
+		map.push_back(new Brick(i * 25, 225, 25));
+	}
+	for (int i = 5; i <= 12; i++)
+	{
+		map.push_back(new Brick(i * 25, 225, 25));
+	}
+
+	for (int i = 8; i <= 14; i++)
+	{
+		map.push_back(new Wall(325, i * 25, 25));
+	}
+	for (int i = 8; i <= 12; i++)
+	{
+		map.push_back(new Brick(i * 25, 250, 25));
+	}
+
+	for (int i = 14; i <= 24; i++)
+	{
+		map.push_back(new Brick(i * 25, 250, 25));
+	}
+	for (int i = 15; i <= 22; i++)
+	{
+		map.push_back(new Brick(i * 25, 275, 25));
+	}
+	for (int i = 11; i <= 14; i++)
+	{
+		map.push_back(new Wall(575, i * 25, 25));
+		map.push_back(new Wall(600, i * 25, 25));
+	}
+
+	for (int i = 26; i <= 29; i++)
+	{
+		map.push_back(new Brick(i * 25, 300, 25));
+		map.push_back(new Brick(i * 25, 400, 25));
+	}
+	for (int i = 14; i <= 22; i++)
+	{
+		map.push_back(new Brick(i * 25, 350, 25));
+	}
+
+	enemy.push_back(new Enemy({ 175, 200 }, 25));
+	enemy.push_back(new Enemy({ 250, 200 }, 25));
+	enemy.push_back(new Enemy({ 450, 225 }, 25));
+	enemy.push_back(new Enemy({ 425, 325 }, 25));
+	enemy.push_back(new Enemy({ 500, 475 }, 25));
+	enemy.push_back(new Enemy({ 125, 500 }, 25));
+	enemy.push_back(new Enemy({ 675, 500 }, 25));
 
 	/*Brick* b = new Brick(300, 375, 25);
 	b->SetIsActive(false);*/
 
-	map.push_back(new InvisFlip(300, 375, 25));
-	map.push_back(new InvisFlip(500, 375, 25));
+	map.push_back(new InvisFlip(125, 200, 25));
+	map.push_back(new InvisFlip(275, 200, 25));
+	map.push_back(new InvisFlip(375, 225, 25));
+	map.push_back(new InvisFlip(600, 225, 25));
+	map.push_back(new InvisFlip(375, 325, 25));
+	map.push_back(new InvisFlip(525, 325, 25));
+	map.push_back(new InvisFlip(225, 475, 25));
+	map.push_back(new InvisFlip(575, 475, 25));
+	map.push_back(new InvisFlip(50, 500, 25));
+	map.push_back(new InvisFlip(200, 500, 25));
+	map.push_back(new InvisFlip(600, 500, 25));
+	map.push_back(new InvisFlip(725, 500, 25));
 
 	//map.push_back(b);
 
 	ballPos = { (float)screenWidth / 2,(float)screenWidth / 2 };
 }
+
 
 void Game::Update()
 {
@@ -97,21 +170,6 @@ void Game::Update()
 
 			t->Update(dt);
 			m_Player->Collision(*t);
-
-			//if (b != nullptr) //Añadir cosas de enemigos (Andre) aqui.
-			//{
-			//    for (Enemy* e : enemies)
-			//    {
-			//        if (b->IsOpen() && CheckCollisionPointRec(e->GetCenter(), b->GetBoxCollider()))
-			//        {
-			//            e->SetTrapped(true);
-			//        }
-			//        if (wasOpen && !b->IsOpen() && CheckCollisionPointRec(e->GetCenter(), b->GetBoxCollider()))
-			//        {
-			//            e->Respawn();
-			//        }
-			//    }
-			//}
 		}
 
 		m_Player->Dig(map);
@@ -138,7 +196,7 @@ void Game::Draw()
 		{
 			ie->EnemyUpdate();
 			if (ie->EnemyCollidesPlayer(*m_Player) && ie->trapped == false)
-				HP-=20;
+				HP -= 20;
 			if (HP <= 0)
 				loseGame = true;
 			ie->EnemyDraw();
@@ -188,7 +246,7 @@ void Game::Draw()
 	{
 		ClearBackground(DARKBLUE);
 		DrawText("LOAD RUNNER", 325, 250, 25, YELLOW);
-		DrawText("Press Space to Start",275, 350, 25, ORANGE);
+		DrawText("Press Space to Start", 275, 350, 25, ORANGE);
 
 		DrawText("Hold A to move left, D to move right", 25, 450, 25, BLACK);
 		DrawText("Use Z and X to destroy blocks behind and in front of you ", 25, 500, 25, BLACK);
@@ -205,19 +263,27 @@ void Game::ResetGame()
 	winGame = false;
 	loseGame = false;
 
-	m_Player->ResetPos({ 400, 100 });
-	enemy[0]->ResetPos({ 350, 100 });
-	enemy[1]->ResetPos({ 650, 100 });
+	m_Player->ResetPos({ 350, 450 });
+	enemy[0]->ResetPos({ 175, 200 });
+	enemy[1]->ResetPos({ 250, 200 });
+	enemy[2]->ResetPos({ 450, 225 });
+	enemy[3]->ResetPos({ 425, 325 });
+	enemy[4]->ResetPos({ 500, 475 });
+	enemy[5]->ResetPos({ 125, 500 });
+	enemy[6]->ResetPos({ 675, 500 });
 
 	coins.clear();
-	
-	coins.push_back(new Gold(100, 275, 25));
-	coins.push_back(new Gold(50, 275, 25));
-	coins.push_back(new Gold(275, 375, 25));
+
+	coins.push_back(new Gold(50, 200, 25));
+	coins.push_back(new Gold(300, 200, 25));
+	coins.push_back(new Gold(400, 225, 25));
+	coins.push_back(new Gold(725, 275, 25));
+	coins.push_back(new Gold(550, 325, 25));
+	coins.push_back(new Gold(725, 375, 25));
+	coins.push_back(new Gold(75, 500, 25));
+	coins.push_back(new Gold(700, 500, 25));
 
 	//std::cout << "coins are: " << coins.size() << '\n';
 	coinCount = coins.size();
 
 }
-
-
