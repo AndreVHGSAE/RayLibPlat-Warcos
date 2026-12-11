@@ -2,6 +2,8 @@
 #include "raylib.h"
 #include "Tile.h"
 #include "Gold.h"
+#include "Brick.h"
+#include <vector>
 class Character
 {
 protected:
@@ -29,5 +31,7 @@ public:
 	Rectangle GetBoxCollider();
 
 	void ResetPos(Vector2 position);
+
+	void Dig(std::vector<Tile*>& map);
 };
 

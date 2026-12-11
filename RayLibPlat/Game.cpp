@@ -38,6 +38,7 @@ void Game::InitGame()
 	}
 
 	enemy.push_back(new Enemy({ 700, 275 }, 25));
+	enemy.push_back(new Enemy({ 1000, 275 }, 25));
 
 	/*Brick* b = new Brick(300, 375, 25);
 	b->SetIsActive(false);*/
@@ -79,6 +80,41 @@ void Game::Update()
 				++temp;
 			}
 		}
+
+		float dt = GetFrameTime();
+		m_Player->Update();
+
+		for (Tile* t : map)
+		{
+			bool wasOpen = false;
+			Brick* b = nullptr;
+			if (t->GetType() == TileType::Brick)
+			{
+				b = static_cast<Brick*>(t);
+				wasOpen = b->IsOpen();
+			}
+
+			t->Update(dt);
+			m_Player->Collision(*t);
+
+			//if (b != nullptr) //Añadir cosas de enemigos (Andre) aqui.
+			//{
+			//    for (Enemy* e : enemies)
+			//    {
+			//        if (b->IsOpen() && CheckCollisionPointRec(e->GetCenter(), b->GetBoxCollider()))
+			//        {
+			//            e->SetTrapped(true);
+			//        }
+			//        if (wasOpen && !b->IsOpen() && CheckCollisionPointRec(e->GetCenter(), b->GetBoxCollider()))
+			//        {
+			//            e->Respawn();
+			//        }
+			//    }
+			//}
+		}
+
+		m_Player->Dig(map);
+		m_Player->Update();
 	}
 
 }
@@ -156,6 +192,7 @@ void Game::ResetGame()
 
 	m_Player->ResetPos({ 400, 100 });
 	enemy[0]->ResetPos({ 350, 100 });
+	enemy[1]->ResetPos({ 650, 100 });
 
 	coins.push_back(new Gold(100, 275, 25));
 	coins.push_back(new Gold(300, 375, 25));

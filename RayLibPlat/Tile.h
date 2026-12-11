@@ -22,7 +22,7 @@ public:
 	Tile(float x, float y, float size);
 	~Tile();
 
-	void Update(float DT);
+	virtual void Update(float DT);
 	virtual void Draw() const = 0;
 
 	TileType GetType() { return type; }

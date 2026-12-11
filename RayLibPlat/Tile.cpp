@@ -1,4 +1,5 @@
 #include "Tile.h"
+#include "Brick.h"
 
 Tile::Tile(float x, float y, float size)
 {
@@ -15,3 +16,5 @@ Tile::~Tile()
 void Tile::Update(float DT)
 {
 }
+
+

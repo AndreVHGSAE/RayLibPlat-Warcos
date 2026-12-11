@@ -146,3 +146,20 @@ void Character::ResetPos(Vector2 position)
     this->position = position;
     this->velocity = { 0, 0 };
 }
+
+void Character::Dig(std::vector<Tile*>& map)
+{
+    int dir = 0;
+    if (IsKeyPressed(KEY_Z)) dir = -1;
+    if (IsKeyPressed(KEY_X)) dir = 1;
+    if (dir == 0 || !isGrounded) return;
+
+    Vector2 probe = { position.x + size / 2 + dir * size, position.y + size + size / 2 };
+    for (Tile* t : map)
+    {
+        if (t->GetType() == TileType::Brick && CheckCollisionPointRec(probe, t->getBoxCollider()))
+        {
+            static_cast<Brick*>(t)->Dig();
+        }
+    }
+}

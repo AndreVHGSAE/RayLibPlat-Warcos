@@ -17,3 +17,27 @@ void Brick::Draw() const
 		DrawRectangle(position.x + 12, position.y + 12, size - 23, size - 12, BROWN);
 	}
 }
+
+void Brick::Update(float DT)
+{
+	if (!isActive)
+	{
+		timer += DT;
+		if (timer >= RespawnTime)
+		{
+			isActive = true;
+			timer = 0.0f;
+		}
+	}
+
+}
+
+void Brick::Dig()
+{
+	if (isActive)
+	{
+		isActive = false;
+		timer = 0.0f;
+	}
+}
+
