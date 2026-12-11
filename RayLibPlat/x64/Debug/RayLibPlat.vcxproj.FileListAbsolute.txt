@@ -13,3 +13,6 @@ C:\Users\Alumno\Downloads\RayLibPlat-Warcos\RayLibPlat\x64\Debug\RayLibPl.85D0DD
 C:\Users\Alumno\Documents\GitHub\RayLibPlat-Warcos\x64\Debug\raylib.dll
 C:\Users\Alumno\Documents\GitHub\RayLibPlat-Warcos\x64\Debug\glfw3.dll
 C:\Users\Alumno\Documents\GitHub\RayLibPlat-Warcos\RayLibPlat\x64\Debug\RayLibPl.85D0DD75.Up2Date
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\x64\Debug\raylib.dll
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\x64\Debug\glfw3.dll
+C:\Users\Alumno\Documents\Miguel Andre Van Hasselt GDP\RayLibPlat-Warcos\RayLibPlat\x64\Debug\RayLibPl.85D0DD75.Up2Date

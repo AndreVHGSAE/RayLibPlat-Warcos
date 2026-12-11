@@ -10,6 +10,7 @@
 #include "Gold.h"
 #include "Enemy.h"
 #include "InvisFlip.h"
+#include <iostream>
 
 class Game
 {
@@ -34,6 +35,8 @@ private:
 
 	int points = 0;
 	int HP = 10;
+
+	int coinCount = 0;
 public:
 	Game();
 	~Game();

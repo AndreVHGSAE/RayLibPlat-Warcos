@@ -7,7 +7,7 @@
 class Character
 {
 protected:
-	Vector2 position;
+	
 	Vector3 velocity = { 0, 0 };
 	float gravity = 0.2f;
 	const float moveSpeed = 1.0f;
@@ -18,6 +18,8 @@ protected:
 	bool flip = false;
 
 public:
+	Vector2 position;
+
 	Character(Vector2 pos, float s);
 	~Character();
 

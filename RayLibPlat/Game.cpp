@@ -28,7 +28,8 @@ void Game::InitGame()
 
 		map.push_back(new Wall(775, i * 25, 25));
 		map.push_back(new Wall(0, i * 25, 25));
-		map.push_back(new Brick(i * 25, 575, 25));
+		map.push_back(new Wall(i * 25, 575, 25));
+		map.push_back(new Brick(i * 25, 550, 25));
 	}
 
 	for (int i = 0; i < 5; i++)
@@ -72,7 +73,7 @@ void Game::Update()
 				delete* temp;
 				temp = coins.erase(temp);
 				points += 1;
-				if (points >= 2)
+				if (points >= coinCount)
 					winGame = true;
 			}
 			else
@@ -115,6 +116,11 @@ void Game::Update()
 
 		m_Player->Dig(map);
 		m_Player->Update();
+
+		if (m_Player->position.y >= 600)
+		{
+			loseGame = true;
+		}
 	}
 
 }
@@ -131,8 +137,8 @@ void Game::Draw()
 		for (auto ie : enemy)
 		{
 			ie->EnemyUpdate();
-			if (ie->EnemyCollidesPlayer(*m_Player))
-			HP--;
+			if (ie->EnemyCollidesPlayer(*m_Player) && ie->trapped == false)
+				HP-=20;
 			if (HP <= 0)
 				loseGame = true;
 			ie->EnemyDraw();
@@ -160,6 +166,7 @@ void Game::Draw()
 
 		//DrawText("Score: ", 10, 10, 25, WHITE);
 		DrawText(TextFormat("Points: %d", points), 10, 10, 25, WHITE);
+		DrawText(TextFormat("/%d", coinCount), 125, 10, 25, WHITE);
 		//DrawText("HP: ", 10, 40, 25, WHITE);
 		DrawText(TextFormat("HP: %d", HP), 10, 40, 25, WHITE);
 	}
@@ -194,8 +201,15 @@ void Game::ResetGame()
 	enemy[0]->ResetPos({ 350, 100 });
 	enemy[1]->ResetPos({ 650, 100 });
 
+	coins.clear();
+	
 	coins.push_back(new Gold(100, 275, 25));
-	coins.push_back(new Gold(300, 375, 25));
+	coins.push_back(new Gold(75, 275, 25));
+	coins.push_back(new Gold(275, 375, 25));
+
+	//std::cout << "coins are: " << coins.size() << '\n';
+	coinCount = coins.size();
+
 }
 
 

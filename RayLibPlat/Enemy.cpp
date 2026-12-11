@@ -1,5 +1,13 @@
 #include "Enemy.h"
 
+bool Enemy::Trapped(Vector2 tilePos)
+{
+    bool sameX = position.x == tilePos.x;
+    bool sameY = position.y == tilePos.y;
+
+    return sameX == sameY;
+}
+
 Enemy::Enemy(Vector2 pos, float s):Character(pos, s)
 {
 }
@@ -15,6 +23,8 @@ void Enemy::EnemyDraw()
 
 void Enemy::EnemyUpdate()
 {
+    
+    
     velocity.y += gravity;
     position.x += velocity.x;
     position.y += velocity.y;
@@ -46,9 +56,15 @@ void Enemy::EnemyCollision(Tile& t)
             }
             else
             {
-                flip = !flip;
+
+                velocity.x = 0;
+                position = t.GetPosition();
             }
+
+            trapped = Trapped(t.GetPosition());
+           
         }
+
         break;
     case TileType::Wall:
         if (t.GetIsActive())
@@ -98,3 +114,4 @@ bool Enemy::EnemyCollidesPlayer(Character& c)
         return false;
     }
 }
+
