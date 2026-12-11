@@ -6,7 +6,7 @@ private:
 	Vector2 position;
 	float size;
 	Rectangle goldCollider;
-	bool isActive = true;
+	bool isActive;
 public:
 	Gold(float x, float y, float size);
 	~Gold();

@@ -4,15 +4,16 @@
 #include "Gold.h"
 class Character
 {
-private:
+protected:
 	Vector2 position;
 	Vector3 velocity = { 0, 0 };
-	float gravity = 0.8f;
-	const float moveSpeed = 5.0f;
+	float gravity = 0.2f;
+	const float moveSpeed = 1.0f;
 	const float jumpForce = -2;
 	float size;
 	bool isGrounded = false;
 	bool isOnStairs = false;
+	bool flip = false;
 
 public:
 	Character(Vector2 pos, float s);
@@ -24,5 +25,9 @@ public:
 	bool CollectGold(Gold& g);
 
 	bool isAlive();
+
+	Rectangle GetBoxCollider();
+
+	void ResetPos(Vector2 position);
 };
 

@@ -2,17 +2,21 @@
 #include <raylib.h>
 #include "Tile.h"
 #include "Character.h"
+#include "Player.h"
 #include <vector>
 #include "Brick.h"
 #include "Wall.h"
 #include "Stairs.h"
 #include "Gold.h"
+#include "Enemy.h"
+#include "InvisFlip.h"
 
 class Game
 {
 private:
 	Tile* Tile1;
-	Character* Player;
+	Character* m_Player;
+	Enemy* Enemy1;
 
 	bool playing = false;
 	const int screenWidth = 800;
@@ -22,8 +26,14 @@ private:
 
 	std::vector<Tile*> map;
 	std::vector<Gold*> coins;
+	std::vector<Enemy*> enemy;
 
 	bool runGame = false;
+	bool winGame = false;
+	bool loseGame = false;
+
+	int points = 0;
+	int HP = 10;
 public:
 	Game();
 	~Game();
@@ -32,5 +42,7 @@ public:
 	void Update();
 	void Draw();
 	bool IsPlaying() { return WindowShouldClose(); }
+
+	void ResetGame();
 };
 

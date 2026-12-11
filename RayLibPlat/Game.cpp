@@ -2,12 +2,14 @@
 #include "Tile.h"
 #include "Gold.h"
 #include "Character.h"
+#include "Player.h"
 
 Game::Game()
 {
 	InitWindow(screenWidth, screenHeight, "Plat");
-    SetTargetFPS(30);
-    Player = new Character({400, 100}, 25);
+	SetTargetFPS(30);
+	m_Player = new Player({ 400, 100 }, 25);
+	//Enemy1 = new Enemy({700, 100}, 25);
 }
 
 Game::~Game()
@@ -16,64 +18,147 @@ Game::~Game()
 
 void Game::InitGame()
 {
-    for (int i = 0; i < 50; i++)
-    {
-        map.push_back(new Brick(i * 25, 425, 25));
-        map.push_back(new Stairs(300, i * 25, 25));
-        map.push_back(new Wall(775, i * 25, 25));
-        map.push_back(new Wall(0, i * 25, 25));
-        map.push_back(new Brick(i * 25, 0, 25));
-        map.push_back(new Brick(i * 25, 575, 25));
+	for (int i = 0; i < 50; i++)
+	{
+		map.push_back(new Brick(i * 25, 425, 25));
+		map.push_back(new Brick(i * 25, 400, 25));
 
-        coins.push_back(new Gold(300, 300, 25));
-    }
-    
-    ballPos = { (float)screenWidth / 2,(float)screenWidth / 2 };
+		map.push_back(new Stairs(625, i * 25, 25));
+		map.push_back(new Stairs(150, i * 25, 25));
+
+		map.push_back(new Wall(775, i * 25, 25));
+		map.push_back(new Wall(0, i * 25, 25));
+		map.push_back(new Brick(i * 25, 575, 25));
+	}
+
+	for (int i = 0; i < 5; i++)
+	{
+		map.push_back(new Brick((i * 25) + 25, 300, 25));
+		map.push_back(new Brick((i * 25) + 650, 300, 25));
+	}
+
+	enemy.push_back(new Enemy({ 700, 275 }, 25));
+
+	/*Brick* b = new Brick(300, 375, 25);
+	b->SetIsActive(false);*/
+
+	map.push_back(new InvisFlip(300, 375, 25));
+	map.push_back(new InvisFlip(500, 375, 25));
+
+	//map.push_back(b);
+
+	ballPos = { (float)screenWidth / 2,(float)screenWidth / 2 };
 }
 
 void Game::Update()
 {
-    if (IsKeyPressed(KEY_SPACE) && runGame == false)
-        runGame = true;
-    if (runGame == true)
-    {
-        Player->Update();
-    }
+	if (IsKeyPressed(KEY_SPACE) && runGame == false)
+	{
+		ResetGame();
+		runGame = true;
+	}
+	if (runGame == true)
+	{
+		m_Player->Update();
+		//Enemy1->EnemyUpdate();
+
+		for (auto temp = coins.begin(); temp != coins.end();)
+		{
+			(*temp)->Draw();
+			if (m_Player->CollectGold(**temp))
+			{
+				(*temp)->SetIsActive(false);
+				delete* temp;
+				temp = coins.erase(temp);
+				points += 1;
+				if (points >= 2)
+					winGame = true;
+			}
+			else
+			{
+				++temp;
+			}
+		}
+	}
+
 }
 
 void Game::Draw()
 {
-    BeginDrawing();
-    if (runGame == true)
-    {
-        ClearBackground(DARKBLUE);
-        DrawText("Ball Moving", 10, 10, 25, BLACK);
-        //DrawCircleV(ballPos, 50, RED);
-        Player->Update();
-        for (auto i : map)
-        {
-            Player->Collision(*i);
-            i->Draw();
-        }
-        for (auto temp : coins)
-        {
-            temp->Draw();
-            if (Player->CollectGold(*temp))
-            {
-                    temp->SetIsActive(false);
-                    //add points
-            }
+	BeginDrawing();
+	if (runGame == true && !loseGame && !winGame)
+	{
+		ClearBackground(BLACK);
+		//DrawCircleV(ballPos, 50, RED);
+		m_Player->Update();
+		m_Player->Draw();
+		for (auto ie : enemy)
+		{
+			ie->EnemyUpdate();
+			if (ie->EnemyCollidesPlayer(*m_Player))
+			HP--;
+			if (HP <= 0)
+				loseGame = true;
+			ie->EnemyDraw();
+		}
+		//Enemy1->EnemyUpdate();
+		for (auto i : map)
+		{
+			m_Player->Collision(*i);
+			i->Draw();
+			for (auto ie : enemy)
+			{
+				ie->EnemyCollision(*i);
+			}
+			//Enemy1->EnemyCollision(*i);
+		}
+		for (auto ie : enemy)
+		{
+			ie->EnemyUpdate();
+			ie->EnemyDraw();
+		}
+		m_Player->Update();
+		m_Player->Draw();
 
-        }
-        Player->Draw();
-    }
-    else
-    {
-        ClearBackground(DARKBLUE);
-        DrawText("LOAD RUNNER", 350, 300, 25, BLACK);
-        DrawText("Press Space to Start", 300, 400, 25, BLACK);
-    }
-    EndDrawing();
+		//Enemy1->EnemyDraw();
+
+		//DrawText("Score: ", 10, 10, 25, WHITE);
+		DrawText(TextFormat("Points: %d", points), 10, 10, 25, WHITE);
+		//DrawText("HP: ", 10, 40, 25, WHITE);
+		DrawText(TextFormat("HP: %d", HP), 10, 40, 25, WHITE);
+	}
+	else if (winGame)
+	{
+		runGame = false;
+		ClearBackground(YELLOW);
+	}
+	else if (loseGame)
+	{
+		runGame = false;
+		ClearBackground(RED);
+	}
+	else
+	{
+		ClearBackground(DARKBLUE);
+		DrawText("LOAD RUNNER", 325, 250, 25, YELLOW);
+		DrawText("Press Space to Start",275, 350, 25, BLACK);
+	}
+	EndDrawing();
+}
+
+void Game::ResetGame()
+{
+	HP = 100;
+	points = 0;
+
+	winGame = false;
+	loseGame = false;
+
+	m_Player->ResetPos({ 400, 100 });
+	enemy[0]->ResetPos({ 350, 100 });
+
+	coins.push_back(new Gold(100, 275, 25));
+	coins.push_back(new Gold(300, 375, 25));
 }
 
 
