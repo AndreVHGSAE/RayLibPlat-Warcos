@@ -128,6 +128,7 @@
     <ClCompile Include="Enemy.cpp" />
     <ClCompile Include="Game.cpp" />
     <ClCompile Include="Gold.cpp" />
+    <ClCompile Include="InvisFlip.cpp" />
     <ClCompile Include="Player.cpp" />
     <ClCompile Include="RayLibPlat.cpp" />
     <ClCompile Include="Stairs.cpp" />
@@ -141,6 +142,7 @@
     <ClInclude Include="Game.h" />
     <ClInclude Include="Gane.h" />
     <ClInclude Include="Gold.h" />
+    <ClInclude Include="InvisFlip.h" />
     <ClInclude Include="Player.h" />
     <ClInclude Include="Stairs.h" />
     <ClInclude Include="Tile.h" />

@@ -110,7 +110,12 @@ void Character::Collision(Tile& t)
             }
         }
         break;
-
+    case TileType::InvisFlip:
+        if (CheckCollisionRecs(collider, t.getBoxCollider()))
+        {
+            
+        }
+        break;
     }
 
 }

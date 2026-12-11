@@ -9,6 +9,7 @@
 #include "Stairs.h"
 #include "Gold.h"
 #include "Enemy.h"
+#include "InvisFlip.h"
 
 class Game
 {

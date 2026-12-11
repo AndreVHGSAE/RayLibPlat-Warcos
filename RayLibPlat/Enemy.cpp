@@ -68,6 +68,21 @@ void Enemy::EnemyCollision(Tile& t)
             }
         }
         break;
+    case TileType::InvisFlip:
+        if (CheckCollisionRecs(collider, t.getBoxCollider()))
+        {
+            if (velocity.x < 0)
+            {
+                position.x += 20;
+                flip = !flip;
+            }
+            else if (velocity.x > 0)
+            {
+                position.x -= 10;
+                flip = !flip;
+            }
+        }
+        break;
     }
 }
 

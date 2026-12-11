@@ -3,7 +3,8 @@
 enum class TileType {
 	Brick,
 	Wall,
-	Stairs
+	Stairs,
+	InvisFlip
 };
 
 class Tile

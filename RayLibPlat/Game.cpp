@@ -39,10 +39,12 @@ void Game::InitGame()
 
 	enemy.push_back(new Enemy({ 700, 275 }, 25));
 
-	Brick* b = new Brick(300, 375, 25);
-	b->SetIsActive(false);
+	/*Brick* b = new Brick(300, 375, 25);
+	b->SetIsActive(false);*/
 
-	map.push_back(b);
+	map.push_back(new InvisFlip(300, 375, 25));
+
+	//map.push_back(b);
 
 	ballPos = { (float)screenWidth / 2,(float)screenWidth / 2 };
 }
