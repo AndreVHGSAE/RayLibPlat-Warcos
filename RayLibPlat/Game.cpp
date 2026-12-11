@@ -18,7 +18,7 @@ Game::~Game()
 
 void Game::InitGame()
 {
-	for (int i = 0; i < 50; i++)
+	for (int i = 0; i < 31; i++)
 	{
 		map.push_back(new Brick(i * 25, 425, 25));
 		map.push_back(new Brick(i * 25, 400, 25));
@@ -165,8 +165,8 @@ void Game::Draw()
 		//Enemy1->EnemyDraw();
 
 		//DrawText("Score: ", 10, 10, 25, WHITE);
-		DrawText(TextFormat("Points: %d", points), 10, 10, 25, WHITE);
-		DrawText(TextFormat("/%d", coinCount), 125, 10, 25, WHITE);
+		DrawText(TextFormat("Gold: %d", points), 10, 10, 25, WHITE);
+		DrawText(TextFormat("/%d", coinCount), 100, 10, 25, WHITE);
 		//DrawText("HP: ", 10, 40, 25, WHITE);
 		DrawText(TextFormat("HP: %d", HP), 10, 40, 25, WHITE);
 	}
@@ -174,17 +174,25 @@ void Game::Draw()
 	{
 		runGame = false;
 		ClearBackground(YELLOW);
+		DrawText("YOU WON", 325, 250, 25, BLACK);
+		DrawText("Press Space to Restart", 235, 350, 25, BLACK);
 	}
 	else if (loseGame)
 	{
 		runGame = false;
 		ClearBackground(RED);
+		DrawText("YOU DIED", 325, 250, 25, BLACK);
+		DrawText("Press Space to Restart", 235, 350, 25, BLACK);
 	}
 	else
 	{
 		ClearBackground(DARKBLUE);
 		DrawText("LOAD RUNNER", 325, 250, 25, YELLOW);
-		DrawText("Press Space to Start",275, 350, 25, BLACK);
+		DrawText("Press Space to Start",275, 350, 25, ORANGE);
+
+		DrawText("Hold A to move left, D to move right", 25, 450, 25, BLACK);
+		DrawText("Use Z and X to destroy blocks behind and in front of you ", 25, 500, 25, BLACK);
+		DrawText("Hold W to go up ladders", 25, 550, 25, BLACK);
 	}
 	EndDrawing();
 }
@@ -204,7 +212,7 @@ void Game::ResetGame()
 	coins.clear();
 	
 	coins.push_back(new Gold(100, 275, 25));
-	coins.push_back(new Gold(75, 275, 25));
+	coins.push_back(new Gold(50, 275, 25));
 	coins.push_back(new Gold(275, 375, 25));
 
 	//std::cout << "coins are: " << coins.size() << '\n';
